@@ -1,0 +1,2 @@
+## Copy / Paste
+Genie 4 is designed to make copying game text a quick and easy process. Instead of highlighting the text and right clicking to copy, or using Ctrl+C, Genie 4 will automatically copy any highlighted text to your Clipboard. All you need to do is highlight text from a window then paste into your desired location.
