@@ -1,3 +1,4 @@
+## Table of Contents
 [Home](https://github.com/GenieClient/Genie4/wiki)<br />
 [Installation](https://github.com/GenieClient/Genie4/wiki/Installation)<br />
 [Connecting and Profiles](https://github.com/GenieClient/Genie4/wiki/Connecting-and-Profiles)<br />
