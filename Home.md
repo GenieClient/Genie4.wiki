@@ -1,6 +1,6 @@
 ## What is Genie 3?
 
-Genie 3 was a paid program used to connect and interact with [Dragonrealms](https://www.play.net/dr/). As of 2021, Genie 3 was released to the public as an open source project, allowing the community to manage its development moving forward. The open source version of Genie 3 removed the key validation and updated the code frameworks to modern versions. It is considered stable, but will not be updated in any meaningful way. If you are new to Genie, it is highly recommended that you use Genie 4.
+Genie 3 was a paid program used to connect and interact with [DragonRealms](https://www.play.net/dr/). As of 2021, Genie 3 was released to the public as an open source project, allowing the community to manage its development moving forward. The open source version of Genie 3 removed the key validation and updated the code frameworks to modern versions. It is considered stable, but will not be updated in any meaningful way. If you are new to Genie, it is highly recommended that you use Genie 4.
 
 The open source version of Genie 3 can be downloaded in the [Genie 3 GitHub repository](https://github.com/GenieClient/genie3/tags). Although there is overlap with Genie 3, this wiki is intended for Genie 4.
 
