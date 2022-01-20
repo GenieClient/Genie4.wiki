@@ -21,4 +21,4 @@ Genie 4 can be downloaded in the [Genie 4 GitHub repository](https://github.com/
 2021-01-18: Create wiki and sidebar structure, input first draft content.
 
 ## **Sample Screen**
-[[images/monitor.png]]
+[[Images/monitor.png]]
