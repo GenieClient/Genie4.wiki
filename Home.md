@@ -15,6 +15,7 @@ Genie 4 can be downloaded in the [Genie 4 GitHub repository](https://github.com/
 * [Genie 3 Discord](https://discord.gg/MtmzE2w) (used for all Genie versions)
 * [Lich Discord](https://discord.gg/uxZWxuX)
 * [Isharon's Genie Settings](http://www.elanthia.org/GenieSettings/)
+* [Elanthipedia](https://elanthipedia.play.net/Main_Page)
 
 ## **Wiki Changelog**
 
