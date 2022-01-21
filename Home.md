@@ -17,9 +17,5 @@ Genie 4 can be downloaded in the [Genie 4 GitHub repository](https://github.com/
 * [Isharon's Genie Settings](http://www.elanthia.org/GenieSettings/)
 * [Elanthipedia](https://elanthipedia.play.net/Main_Page)
 
-## **Wiki Changelog**
-
-2021-01-18: Create wiki and sidebar structure, input first draft content.
-
 ## **Sample Screen**
 [[Images/monitor.png]]
