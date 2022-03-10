@@ -6,7 +6,7 @@ Genie 3 was a paid program used to connect and interact with [DragonRealms](http
 
 # What is Genie 4?
 
-Genie 4 is the newest version of Genie that will / does incorporate new development, features, and functionality as the community continues to improve the program. This is the only version that will be actively maintained.
+Genie 4 is latest version of Genie, which includes new development, features, and functionality as the community continues to improve the program. This is the only version that is actively maintained.
 
 Genie 4 can be downloaded in the [Genie 4 GitHub repository](https://github.com/GenieClient/Genie4/tags). Please review the installation instructions included in this User Guide.
 
