@@ -1,3 +1,6 @@
+# Latest Release
+[Click here for the latest release](https://github.com/GenieClient/Genie4/releases/latest).
+
 # What is Genie 3?
 
 Genie 3 was a paid program used to connect and interact with [DragonRealms](https://www.play.net/dr/). As of 2021, Genie 3 was released to the public as an open source project, allowing the community to manage its development moving forward. In March 2022, Simutronics is making a change on their end that will end Genie 3's ability to connect to DragonRealms. For that reason, support of Genie 3 is being discontinued, and you should instead [install](https://github.com/GenieClient/Genie4/wiki/01.-Installation#fresh-installation) or [upgrade](https://github.com/GenieClient/Genie4/wiki/01.-Installation#upgrade-from-genie-3) to Genie 4.
