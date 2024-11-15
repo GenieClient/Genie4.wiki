@@ -11,6 +11,8 @@ Genie 4 is latest version of Genie, which includes new development, features, an
 
 Genie 4 can be downloaded in the [Genie 4 GitHub repository](https://github.com/GenieClient/Genie4/tags). Please review the installation instructions included in this User Guide.
 
+We are eternally grateful to Djordje ([Mark Cherry](https://github.com/mj-colonel-panic)) for his invaluable contributions to Genie 4 before he passed. His guidance and technical expertise not only shaped the evolution of Genie 4, but left a lasting impact on the community. He will be in our hearts for years to come.
+
 # **Quick Resources**
 
 * [Genie 4 Discord](https://discord.gg/MtmzE2w)
